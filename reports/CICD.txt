@@ -1,0 +1,104 @@
+GitHub Actions CI/CD workflow - run #31875416502
+Trigger: push to main (commit c75d168)
+Timestamp: 2026-08-15 08:50:36 UTC
+
+== gh run list ==
+completed	success	CI: allow React warnings (exhaustive-deps) so build succeeds	CI/CD	main	push	31875416502	44s	2026-08-15T08:49:02Z
+completed	failure	Fix frontend routing, root assets, populate dataset; capture tasks 18…	CI/CD	main	push	31875291446	39s	2026-08-15T08:45:53Z
+
+== full run view ==
+
+✓ main CI/CD · 31875416502
+Triggered via push about 1 minute ago
+
+JOBS
+✓ Build React frontend in 40s (ID 94990292850)
+✓ Django system check in 11s (ID 94990292879)
+✓ Node dealer API syntax check in 12s (ID 94990292938)
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Build React frontend: .github#2
+
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Django system check: .github#2
+
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Node dealer API syntax check: .github#2
+
+
+ARTIFACTS
+react-build
+
+For more information about a job, try: gh run view --job=<job-id>
+View this run on GitHub: https://github.com/vominhnhatquang/fullstack_developer_capstone/actions/runs/31875416502
+
+== per-job step detail ==
+---- job 94990292850 ----
+
+✓ main CI/CD · 31875416502
+Triggered via push about 1 minute ago
+
+✓ Build React frontend in 40s (ID 94990292850)
+  ✓ Set up job
+  ✓ Run actions/checkout@v4
+  ✓ Run actions/setup-node@v4
+  ✓ Install Node deps
+  ✓ Build React production bundle
+  ✓ Upload build artifact
+  ✓ Post Run actions/setup-node@v4
+  ✓ Post Run actions/checkout@v4
+  ✓ Complete job
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Build React frontend: .github#2
+
+
+To see the full job log, try: gh run view --log --job=94990292850
+View this run on GitHub: https://github.com/vominhnhatquang/fullstack_developer_capstone/actions/runs/31875416502
+---- job 94990292879 ----
+
+✓ main CI/CD · 31875416502
+Triggered via push about 1 minute ago
+
+✓ Django system check in 11s (ID 94990292879)
+  ✓ Set up job
+  ✓ Run actions/checkout@v4
+  ✓ Run actions/setup-python@v5
+  ✓ Install Python deps
+  ✓ Django system check
+  ✓ Django migrate
+  ✓ Post Run actions/setup-python@v5
+  ✓ Post Run actions/checkout@v4
+  ✓ Complete job
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Django system check: .github#2
+
+
+To see the full job log, try: gh run view --log --job=94990292879
+View this run on GitHub: https://github.com/vominhnhatquang/fullstack_developer_capstone/actions/runs/31875416502
+---- job 94990292938 ----
+
+✓ main CI/CD · 31875416502
+Triggered via push about 1 minute ago
+
+✓ Node dealer API syntax check in 12s (ID 94990292938)
+  ✓ Set up job
+  ✓ Run actions/checkout@v4
+  ✓ Run actions/setup-node@v4
+  ✓ npm install
+  ✓ Node syntax check
+  ✓ Post Run actions/setup-node@v4
+  ✓ Post Run actions/checkout@v4
+  ✓ Complete job
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Node dealer API syntax check: .github#2
+
+
+To see the full job log, try: gh run view --log --job=94990292938
+View this run on GitHub: https://github.com/vominhnhatquang/fullstack_developer_capstone/actions/runs/31875416502
