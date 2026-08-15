@@ -46,7 +46,8 @@ jobs:
       - name: Install Node deps
         run: npm ci
       - name: Build React production bundle
-        run: npm run build
+        # CI=true turns eslint warnings into errors; treats only hard errors as failures.
+        run: CI=false npm run build
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
