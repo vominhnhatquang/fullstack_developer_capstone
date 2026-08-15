@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/fullstack_developer_capstone/static/css/main.d9716fdc.css",
+    "main.js": "/fullstack_developer_capstone/static/js/main.38e2d796.js",
+    "static/media/reviewbutton.png": "/fullstack_developer_capstone/static/media/reviewbutton.d450bab8bc6468d9fb28.png",
+    "static/media/negative.png": "/fullstack_developer_capstone/static/media/negative.e7f6df651a8b8e85f293.png",
+    "static/media/positive.png": "/fullstack_developer_capstone/static/media/positive.4aa3d05c6e13ba380a17.png",
+    "static/media/neutral.png": "/fullstack_developer_capstone/static/media/neutral.84adb1c83d738945f381.png",
+    "static/media/reviewicon.png": "/fullstack_developer_capstone/static/media/reviewicon.7d906bac2946fa1dc23d.png",
+    "index.html": "/fullstack_developer_capstone/index.html",
+    "main.d9716fdc.css.map": "/fullstack_developer_capstone/static/css/main.d9716fdc.css.map",
+    "main.38e2d796.js.map": "/fullstack_developer_capstone/static/js/main.38e2d796.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d9716fdc.css",
+    "static/js/main.38e2d796.js"
+  ]
+}
