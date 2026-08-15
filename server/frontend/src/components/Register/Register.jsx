@@ -26,7 +26,9 @@ const Register = () => {
     const json = await res.json();
     if (json.status) {
       sessionStorage.setItem("username", json.userName);
-      window.location.href = window.location.origin;
+      sessionStorage.setItem("firstname", firstName);
+      sessionStorage.setItem("lastname", lastName);
+      window.location.href = window.location.origin + "/dealers";
     } else {
       alert("The user already exists.");
     }

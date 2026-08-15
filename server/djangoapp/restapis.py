@@ -1,10 +1,12 @@
 import requests
 import os
 from dotenv import load_dotenv
+from pathlib import Path
 
-load_dotenv()
+# Load .env from this module's directory (works regardless of cwd).
+load_dotenv(Path(__file__).resolve().parent / '.env')
 
-backend_url = os.getenv('backend_url', default="http://localhost:3030")
+backend_url = os.getenv('backend_url', default="http://127.0.0.1:3030")
 sentiment_analyzer_url = os.getenv('sentiment_analyzer_url', default="http://localhost:5050/")
 
 

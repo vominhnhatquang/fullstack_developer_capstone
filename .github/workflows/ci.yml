@@ -1,0 +1,75 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  django-checks:
+    name: Django system check
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Python deps
+        run: |
+          pip install -r requirements.txt
+      - name: Django system check
+        run: |
+          python manage.py check
+      - name: Django migrate
+        run: |
+          python manage.py makemigrations djangoapp
+          python manage.py migrate
+
+  react-build:
+    name: Build React frontend
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server/frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: server/frontend/package-lock.json
+      - name: Install Node deps
+        run: npm ci
+      - name: Build React production bundle
+        run: npm run build
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: react-build
+          path: server/frontend/build
+          if-no-files-found: error
+
+  node-backend-check:
+    name: Node dealer API syntax check
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: server/database
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: npm install
+        run: npm install
+      - name: Node syntax check
+        run: |
+          node --check app.js
+          node --check dealership.js
+          node --check inventory.js
+          node --check review.js
